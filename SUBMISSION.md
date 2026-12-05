@@ -8,7 +8,7 @@ Institution & Roll Identifier: VIT | 23BCE9236
 
 GitHub Repository Link: https://github.com/sandyilan/sabuhft
 
-Target Commit Hash: main
+Target Commit Hash: 4b75672a32000670f942a4312413e2caeb960680
 
 ## 1. Problem Definition
 
