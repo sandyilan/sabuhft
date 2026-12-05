@@ -1,0 +1,14 @@
+dist
+build
+*.egg-info
+*.npz
+__pycache__
+*.pyc
+.pytest_cache
+.DS_Store
+venv
+.venv
+docs/_build
+**/target
+**/tmp_*
+**/*.so
